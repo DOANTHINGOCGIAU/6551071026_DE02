@@ -1,0 +1,62 @@
+.team-item {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.team-item img {
+  width: 100%;
+  height: auto;
+}
+
+.team-item .down-content {
+  padding: 20px;
+}
+
+.team-item h4 {
+  font-size: 20px;
+  color: #395ba8;
+  margin-bottom: 5px;
+}
+
+.team-item span {
+  display: block;
+  font-weight: 600;
+  color: #f33f3f;
+  margin-bottom: 10px;
+}
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.contact-form .gender {
+  margin-bottom: 15px;
+}
+
+.contact-form button {
+  background-color: #f33f3f;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #121212;
+}
